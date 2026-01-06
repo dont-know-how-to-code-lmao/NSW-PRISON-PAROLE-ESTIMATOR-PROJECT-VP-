@@ -1,0 +1,59 @@
+{
+  "identity": {
+    "full_name": "Jordan Michael Keane",
+    "dob": "14/09/1988",
+    "min_number": "48392015",
+    "correctional_centre": "Parklea Correctional Centre"
+  },
+  "time_served": {
+    "years": 2,
+    "months": 4,
+    "days": 10
+  },
+  "sentence_type": "Concurrent",
+  "inputs": {
+    "snpp_offenses": [
+      {
+        "offense_code": "7",
+        "offense": "Sexual assault (s 61I)",
+        "sentence": {
+          "years": "8",
+          "months": "0",
+          "days": "0"
+        },
+        "parole": {
+          "years": "5",
+          "months": "0",
+          "days": "0"
+        },
+        "parole_source": "court"
+      }
+    ],
+    "nonsnpp_offenses": []
+  },
+  "results": {
+    "sentence_type": "Concurrent",
+    "time_served": {
+      "years": 2,
+      "months": 4,
+      "days": 10
+    },
+    "tes": {
+      "years": 8,
+      "months": 0,
+      "days": 0
+    },
+    "remaining": {
+      "years": 5,
+      "months": 7,
+      "days": 25
+    },
+    "days_remaining": 2060,
+    "required_npp": {
+      "years": 5,
+      "months": 0,
+      "days": 0
+    },
+    "parole_eligible": false
+  }
+}
